@@ -31,4 +31,4 @@ You can create an edge as follows:
 
 ## Saving
 1. Press `C` to copy all map data to your clipboard.
-2. Paste the map data into `blairpath/assets/data.json`.
+2. Paste the map data into `/assets/data.json` under Blairpath's repository. Submit a pull request if you'd like to propose a change.
