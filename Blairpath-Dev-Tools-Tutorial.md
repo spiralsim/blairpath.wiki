@@ -14,7 +14,7 @@ While on the map page, press `T` to toggle dev tools. This lets you view and edi
 Blairpath's vertices are further divided into 3 subtypes, each displayed with a different shape and created through a different method.
 | Subtype | How it's displayed | How to create it |
 | --- | --- | --- |
-| Place | Place name | Must be added through text in `data.json` |
+| Place | Place name (portables also have a red rectangle) | Must be added through text in `data.json` |
 | Path | Circle | Press `P` to add at the cursor |
 | Border | Square | Press `B` to add at the cursor |
 
