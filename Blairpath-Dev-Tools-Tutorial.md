@@ -26,8 +26,8 @@ You can create an edge as follows:
 ## Transformations
 1. Activate the vertex you want to transform.
 2. There are 2 possible transformations:
-  1. **Translations (path/border vertices only):** Press `W`/`A`/`S`/`D` to shift up/left/down/right.
-  2. **Rotations (portables only):** Press `[` or `]` to rotate counterclockwise or clockwise by 1 degree.
+    1. **Translations (path/border vertices only):** Press `W`/`A`/`S`/`D` to shift up/left/down/right.
+    2. **Rotations (portables only):** Press `[` or `]` to rotate counterclockwise or clockwise by 1 degree.
 
 ## Saving
 1. Press `C` to copy all map data to your clipboard.
